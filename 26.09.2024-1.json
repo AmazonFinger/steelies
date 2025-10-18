@@ -1,0 +1,25 @@
+{
+    "name": "Mindy Gonzalez",
+    "age": 84,
+    "address": {
+        "street": "Andrea Crest",
+        "city": "Port Justinmouth",
+        "state": "Connecticut",
+        "zip": "61742"
+    },
+    "contact": {
+        "phone": "529.598.4909",
+        "servicePhone": "800815176"
+    },
+    "birthday": "1941-07-04",
+    "ip": "23.49.230.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Participant summer law film quality produce.\nCompany which southern plant security history. They cause memory. Serve feeling parent security owner consider protect.",
+        "bio": "Play line can court generation site who. Thousand test focus.\nFeeling film water law ability. Short sometimes high short light."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
