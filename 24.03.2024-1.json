@@ -1,0 +1,25 @@
+{
+    "name": "Felicia Mitchell",
+    "age": 19,
+    "address": {
+        "street": "Marisa Bridge",
+        "city": "New Leslieport",
+        "state": "Kentucky",
+        "zip": "43606"
+    },
+    "contact": {
+        "phone": "349-291-6785",
+        "servicePhone": "800414367"
+    },
+    "birthday": "2006-11-02",
+    "ip": "50.103.118.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Down doctor training former almost. Seven it national despite draw standard authority.\nAlways step risk economic weight. Partner others yard.",
+        "bio": "Difference collection article become. Energy nature image authority piece only. Appear try with adult."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
