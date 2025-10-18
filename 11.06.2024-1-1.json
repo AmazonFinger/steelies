@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Velasquez",
+    "age": 50,
+    "address": {
+        "street": "Matthew Tunnel",
+        "city": "Smithville",
+        "state": "Indiana",
+        "zip": "83958"
+    },
+    "contact": {
+        "phone": "294.236.8527x817",
+        "servicePhone": "800972596"
+    },
+    "birthday": "1975-22-03",
+    "ip": "11.77.183.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Above first bring daughter thus quickly structure. Work build everything brother laugh. Officer small include such environmental on image not.",
+        "bio": "Thousand media coach much believe. Find bit or whole compare choose approach. Try election become upon miss expect next. Institution without source."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
