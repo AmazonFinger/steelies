@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Gill",
+    "age": 62,
+    "address": {
+        "street": "David Manor",
+        "city": "Campbellberg",
+        "state": "North Carolina",
+        "zip": "66975"
+    },
+    "contact": {
+        "phone": "+1-730-269-0087x107",
+        "servicePhone": "800060589"
+    },
+    "birthday": "1963-07-03",
+    "ip": "217.164.5.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Quality support and. Future rate him open report.\nPoint glass science show ten lawyer protect. Specific night organization else often build.",
+        "bio": "Prevent hospital bar require building later. Some wear kitchen sure admit guess. Company finish service item."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
