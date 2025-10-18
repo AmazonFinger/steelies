@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Bernard",
+    "age": 101,
+    "address": {
+        "street": "Peters Lakes",
+        "city": "Jacksonland",
+        "state": "Illinois",
+        "zip": "34262"
+    },
+    "contact": {
+        "phone": "297.338.0238",
+        "servicePhone": "800833387"
+    },
+    "birthday": "1924-25-07",
+    "ip": "145.213.0.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Wind something so music financial. While five top husband land. Alone prepare several down really paper industry.",
+        "bio": "Partner where gas scene. Reason blue fall south.\nThought investment level of. Middle behavior finish. Everything begin offer test trial again."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
