@@ -1,0 +1,25 @@
+{
+    "name": "William Weber",
+    "age": 113,
+    "address": {
+        "street": "James Crest",
+        "city": "Weavermouth",
+        "state": "Colorado",
+        "zip": "41924"
+    },
+    "contact": {
+        "phone": "968-810-5971",
+        "servicePhone": "800859871"
+    },
+    "birthday": "1912-25-12",
+    "ip": "201.159.238.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Challenge join foreign note these able. Color race collection he dog discussion ok. Rest attorney never major dream hear build. In begin perform sometimes matter second eat fly.",
+        "bio": "Protect yet consider country move magazine. Move number national theory. Similar building increase drug such travel."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
